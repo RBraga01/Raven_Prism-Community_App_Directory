@@ -1,0 +1,80 @@
+{
+  "agent-hud-raven": {
+    "image_url": "https://raw.githubusercontent.com/RBraga01/agent-hud/main/docs/screens_night.png",
+    "source_url": "https://github.com/RBraga01/agent-hud/blob/main/docs/screens_night.png",
+    "alt": "Raven Agent HUD task list shown in an author-published simulator capture",
+    "label": "Developer screenshot · simulator"
+  },
+  "art-studio": {
+    "image_url": "https://raw.githubusercontent.com/RavenResonance/raven-starter-project/main/assets/documentation/example-screenshots/art_studio.png",
+    "source_url": "https://github.com/RavenResonance/raven-starter-project/blob/main/assets/documentation/example-screenshots/art_studio.png",
+    "alt": "Art Studio interface in Raven's official starter examples",
+    "label": "Official example screenshot"
+  },
+  "blinksnap": {
+    "image_url": "https://raw.githubusercontent.com/srcJin/raven-blink-snap/main/media/01-ready.png",
+    "source_url": "https://github.com/srcJin/raven-blink-snap/blob/main/media/01-ready.png",
+    "alt": "BlinkSnap ready screen from the developer's repository",
+    "label": "Developer screenshot · simulator"
+  },
+  "counter-stopwatch": {
+    "image_url": "https://raw.githubusercontent.com/RavenResonance/raven-starter-project/main/assets/documentation/example-screenshots/counter.png",
+    "source_url": "https://github.com/RavenResonance/raven-starter-project/blob/main/assets/documentation/example-screenshots/counter.png",
+    "alt": "Counter and stopwatch interface in the official starter examples",
+    "label": "Official example screenshot"
+  },
+  "doomed-prism": {
+    "image_url": "https://raw.githubusercontent.com/RBraga01/DOOMed-Prism/main/docs/media/raven-simulator.gif",
+    "source_url": "https://github.com/RBraga01/DOOMed-Prism/blob/main/docs/media/raven-simulator.gif",
+    "alt": "Animated DOOMed Prism game capture from the Raven Simulator",
+    "label": "Developer animation · simulator"
+  },
+  "ease": {
+    "image_url": "https://raw.githubusercontent.com/srcJin/raven-ease/main/media/03-gaze.png",
+    "source_url": "https://github.com/srcJin/raven-ease/blob/main/media/03-gaze.png",
+    "alt": "Ease gaze-guided exercise screen published by the developer",
+    "label": "Developer screenshot · simulator"
+  },
+  "egogaze": {
+    "image_url": "https://raw.githubusercontent.com/srcJin/raven-ego-gaze/main/media/02-recording.png",
+    "source_url": "https://github.com/srcJin/raven-ego-gaze/blob/main/media/02-recording.png",
+    "alt": "EgoGaze recording interface published by the developer",
+    "label": "Developer screenshot · simulator"
+  },
+  "hello-world": {
+    "image_url": "https://raw.githubusercontent.com/RavenResonance/raven-starter-project/main/assets/documentation/example-screenshots/hello_world.png",
+    "source_url": "https://github.com/RavenResonance/raven-starter-project/blob/main/assets/documentation/example-screenshots/hello_world.png",
+    "alt": "Hello World interface from Raven's official starter examples",
+    "label": "Official example screenshot"
+  },
+  "nail-ar": {
+    "image_url": "https://raw.githubusercontent.com/jayasrisng/nail-AR/main/assets/demo/nail-overlay.png",
+    "source_url": "https://github.com/jayasrisng/nail-AR/blob/main/assets/demo/nail-overlay.png",
+    "alt": "Nail AR preview image published by the developer",
+    "label": "Developer preview"
+  },
+  "nevermore-halloween": {
+    "image_url": "https://raw.githubusercontent.com/RBraga01/GlassPlay/main/experiences/nevermore/cover.webp",
+    "source_url": "https://github.com/RBraga01/GlassPlay/blob/main/experiences/nevermore/cover.webp",
+    "alt": "Illustrated Nevermore Halloween promotional cover",
+    "label": "Project artwork · not a screenshot"
+  },
+  "overblaster": {
+    "image_url": "https://raw.githubusercontent.com/OverLord-Labs/OverBlaster-Raven/main/docs/screenshots/play.png",
+    "source_url": "https://github.com/OverLord-Labs/OverBlaster-Raven/blob/main/docs/screenshots/play.png",
+    "alt": "OverBlaster game preview published in the developer's screenshots",
+    "label": "Developer screenshot"
+  },
+  "raven-pet": {
+    "image_url": "https://raw.githubusercontent.com/ofranken/RavenPrismTamagotchi/main/docs/gifs/happy.gif",
+    "source_url": "https://github.com/ofranken/RavenPrismTamagotchi/blob/main/docs/gifs/happy.gif",
+    "alt": "Animated pixel-art Raven Pet companion in a happy state",
+    "label": "Developer animation"
+  },
+  "simple-ai-app": {
+    "image_url": "https://raw.githubusercontent.com/RavenResonance/raven-starter-project/main/assets/documentation/example-screenshots/simple_ai_app.png",
+    "source_url": "https://github.com/RavenResonance/raven-starter-project/blob/main/assets/documentation/example-screenshots/simple_ai_app.png",
+    "alt": "Simple AI App interface from Raven's official starter examples",
+    "label": "Official example screenshot"
+  }
+}
