@@ -14,7 +14,7 @@ Find applications, creative experiments and official examples built for Raven Pr
 
 ## Explore the directory
 
-Start with the **[website](https://rbraga01.github.io/Raven_Prism-Community_App_Directory/)** to search by application, creator or feature, filter categories and availability, and follow links to the original authors.
+Start with the **[website](https://rbraga01.github.io/Raven_Prism-Community_App_Directory/)** to search by application, creator or feature, filter categories and availability, and follow links to the original authors. Where public, attributable media is available, the grid also shows a screenshot, animation or labelled project cover linked back to its creator. Images do **not** establish physical-device compatibility; entries without approved previews remain text-only. See the [preview and capture policy](docs/PREVIEW_MEDIA.md).
 
 The alphabetical table below is a readable overview. Some entries are official starter examples; others are community projects, demonstrations or downloadable releases. Public source code does **not** necessarily mean an app is ready to install.
 
