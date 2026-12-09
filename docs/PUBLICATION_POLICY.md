@@ -13,6 +13,9 @@ Record project name, author/organization, original concise description, category
 ## Excluded
 No unpublished repositories, private research or testing, internal issue analyses, personal/device logs, credentials, contacts or private screenshots. Do not mirror commercial comic chapters, third-party art, audio, videos, model weights or proprietary SDK code.
 
+## Public preview media
+The website may link to public creator-provided screenshots, animations or project covers in `docs/media.json`, with a source link and precise provenance label. Do not copy third-party media into the directory or imply a simulator capture was taken on physical hardware. Link only after reviewing creator rights, privacy and the original source; respond to correction or removal requests. See [the preview policy](PREVIEW_MEDIA.md).
+
 ## Verification and labels
 - `Source code` proves a repository is publicly accessible, not that the software works.
 - `Official example` identifies the origin, not a release-grade app.

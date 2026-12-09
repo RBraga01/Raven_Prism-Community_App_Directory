@@ -35,6 +35,7 @@ the site loads `docs/apps.json` and JavaScript modules from the same origin.
 | Goal | Edit |
 | --- | --- |
 | Add or correct an application | `data/apps.json` |
+| Add or correct a verified app preview | `docs/media.json` (see [preview policy](PREVIEW_MEDIA.md)) |
 | Update the website layout or copy | `docs/index.html` |
 | Change interactive behavior | `docs/app.mjs` |
 | Change search, sorting or insights | `docs/catalog-core.mjs` |

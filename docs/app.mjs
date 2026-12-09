@@ -18,6 +18,7 @@ const elements = {
 };
 let state = parseFilters(window.location.search);
 let apps = [];
+let previewMedia = Object.create(null);
 let loaded = false;
 
 function create(tag, className = "", text = "") {
@@ -81,6 +82,40 @@ function supplementalLabel(url) {
   return "More details";
 }
 
+function createPreview(app) {
+  const media = previewMedia[app.id];
+  if (!media || !["image_url", "source_url", "alt", "label"].every(
+    (field) => typeof media[field] === "string" && media[field].length > 0
+  )) return null;
+  try {
+    const imageURL = new URL(media.image_url);
+    const sourceURL = new URL(media.source_url);
+    const parts = imageURL.pathname.split("/");
+    if (imageURL.protocol !== "https:" || imageURL.hostname !== "raw.githubusercontent.com" ||
+        imageURL.username || imageURL.password || imageURL.port || imageURL.search || imageURL.hash ||
+        sourceURL.protocol !== "https:" || sourceURL.hostname !== "github.com" ||
+        sourceURL.username || sourceURL.password || sourceURL.port ||
+        parts.length < 5 || parts[0] !== "" || parts.slice(1).some((part) => !part) ||
+        !/\.(png|jpe?g|webp|gif)$/i.test(imageURL.pathname)) return null;
+    const expectedSource = "/" + parts[1] + "/" + parts[2] + "/blob/" + parts.slice(3).join("/");
+    if (sourceURL.pathname !== expectedSource || sourceURL.search || sourceURL.hash) return null;
+    const figure = create("figure", "app-preview");
+    const link = publicLink("", sourceURL.href, "app-preview-link");
+    link.setAttribute("aria-label", "View original " + app.name + " preview");
+    const img = create("img");
+    img.src = imageURL.href;
+    img.alt = media.alt;
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.addEventListener("error", () => figure.remove());
+    link.append(img);
+    const caption = create("figcaption", "app-preview-credit");
+    caption.append(publicLink(media.label, sourceURL.href));
+    figure.append(link, caption);
+    return figure;
+  } catch { return null; }
+}
+
 function createCard(app) {
   const card = create("article", "app-card");
   const top = create("div", "app-card-top");
@@ -95,6 +130,8 @@ function createCard(app) {
   const links = create("div", "card-links");
   links.append(publicLink("View source", app.source_url));
   if (app.demo_url) links.append(publicLink(supplementalLabel(app.demo_url) + "", app.demo_url));
+  const preview = createPreview(app);
+  if (preview) card.append(preview);
   card.append(top, h3, creator, description, links);
   return card;
 }
@@ -251,6 +288,15 @@ async function loadCatalog() {
       typeof app.category !== "string" ||
       typeof app.source_url !== "string"
     )) throw new Error("Invalid catalog data");
+    previewMedia = Object.create(null);
+    try {
+      const mediaResponse = await fetch("./media.json", { cache: "no-cache" });
+      if (mediaResponse.ok) {
+        const mediaData = await mediaResponse.json();
+        if (mediaData && typeof mediaData === "object" && !Array.isArray(mediaData))
+          previewMedia = mediaData;
+      }
+    } catch { /* Optional previews must never block the directory. */ }
     apps = data;
     loaded = true;
     const info = catalogInsights(apps);

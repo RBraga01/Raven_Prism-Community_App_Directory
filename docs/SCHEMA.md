@@ -2,6 +2,8 @@
 
 Source of truth: `data/apps.json`. An array of records, each containing:
 
+Visual previews are optional, maintained separately in `docs/media.json`, and do not alter this catalog, CSV or Google Sheets schema. See [PREVIEW_MEDIA.md](PREVIEW_MEDIA.md).
+
 | Field | Type | Requirement |
 | --- | --- | --- |
 | `id` | string | Unique lowercase slug |
