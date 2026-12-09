@@ -90,16 +90,17 @@ function createPreview(app) {
   try {
     const imageURL = new URL(media.image_url);
     const sourceURL = new URL(media.source_url);
+    const parts = imageURL.pathname.split("/");
     if (imageURL.protocol !== "https:" || imageURL.hostname !== "raw.githubusercontent.com" ||
         imageURL.username || imageURL.password || imageURL.port || imageURL.search || imageURL.hash ||
         sourceURL.protocol !== "https:" || sourceURL.hostname !== "github.com" ||
         sourceURL.username || sourceURL.password || sourceURL.port ||
-        !/^\\/[^/]+\\/[^/]+\\/[^/]+\\/.+\\.(png|jpe?g|webp|gif)$/i.test(imageURL.pathname))
-      return null;
-    const expectedSource = imageURL.pathname.replace(/^\\/([^/]+)\\/([^/]+)\\/([^/]+)\\//, "/$1/$2/blob/$3/");
+        parts.length < 5 || parts[0] !== "" || parts.slice(1).some((part) => !part) ||
+        !/\.(png|jpe?g|webp|gif)$/i.test(imageURL.pathname)) return null;
+    const expectedSource = "/" + parts[1] + "/" + parts[2] + "/blob/" + parts.slice(3).join("/");
     if (sourceURL.pathname !== expectedSource || sourceURL.search || sourceURL.hash) return null;
     const figure = create("figure", "app-preview");
-    const link = publicLink("","" + sourceURL.href, "app-preview-link");
+    const link = publicLink("", sourceURL.href, "app-preview-link");
     link.setAttribute("aria-label", "View original " + app.name + " preview");
     const img = create("img");
     img.src = imageURL.href;
