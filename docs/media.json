@@ -23,6 +23,12 @@
     "alt": "Counter and stopwatch interface in the official starter examples",
     "label": "Official example screenshot"
   },
+  "do-not-press-christmas": {
+    "image_url": "https://raw.githubusercontent.com/RBraga01/GlassPlay/7fa6bf1aece2fb1aa390e82def92ff9684369ea9/public/brand/do-not-press-christmas-game.webp",
+    "source_url": "https://github.com/RBraga01/GlassPlay/blob/7fa6bf1aece2fb1aa390e82def92ff9684369ea9/public/brand/do-not-press-christmas-game.webp",
+    "alt": "Red DO NOT PRESS button in the snowy railway station, captured in the released browser preview",
+    "label": "Developer screenshot - browser preview"
+  },
   "doomed-prism": {
     "image_url": "https://raw.githubusercontent.com/RBraga01/DOOMed-Prism/main/docs/media/raven-simulator.gif",
     "source_url": "https://github.com/RBraga01/DOOMed-Prism/blob/main/docs/media/raven-simulator.gif",

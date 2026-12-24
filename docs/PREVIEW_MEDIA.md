@@ -1,6 +1,6 @@
 # Public app previews
 
-The website displays optional, **author-sourced** previews from `docs/media.json`. This is a small, manually reviewed overlay for the 22 approved catalog entries; the canonical app list remains `data/apps.json`. The catalog's CSV, README table and Google Sheets sync do not contain or require image fields.
+The website displays optional, **author-sourced** previews from `docs/media.json`. This is a small, manually reviewed overlay for the approved catalog entries; the canonical app list remains `data/apps.json`. The catalog's CSV, README table and Google Sheets sync do not contain or require image fields.
 
 ## Add a preview
 
