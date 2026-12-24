@@ -29,6 +29,7 @@ The alphabetical table below is a readable overview. Some entries are official s
 | [Clear Cue](<https://github.com/JwongtheCodyBoy/raven-starter-project_realityhack2026>) | Accessibility | JwongtheCodyBoy | Source code |
 | [Counter / Stopwatch](<https://github.com/RavenResonance/raven-starter-project/tree/main/examples/counter>) | Official examples | Raven Resonance | Official example |
 | [Cue](<https://github.com/mjoisgreat/Cue-raven>) | Productivity | mjoisgreat | Source code |
+| [DO NOT PRESS - Christmas Edition](<https://github.com/RBraga01/GlassPlay/releases/tag/christmas-rc3-preview>) | Creative & art | RBraga01 / GlassPlay | Downloadable release |
 | [DOOMed Prism](<https://github.com/RBraga01/DOOMed-Prism>) | Games | RBraga01 | Source code |
 | [DreamLens / Gradient](<https://github.com/Jshengdev/Gradient>) | Developer tools | Jshengdev | Source code |
 | [Ease](<https://github.com/srcJin/raven-ease>) | Wellness | srcJin | Source code |

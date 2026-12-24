@@ -60,6 +60,16 @@
     "availability": "Source code"
   },
   {
+    "id": "do-not-press-christmas",
+    "name": "DO NOT PRESS - Christmas Edition",
+    "category": "Creative & art",
+    "developer": "RBraga01 / GlassPlay",
+    "description": "Small, weird Christmas surprises when you press the red button. Set in the world of Midnight Post. Free browser and Raven Simulator preview; physical Prism untested.",
+    "source_url": "https://github.com/RBraga01/GlassPlay/releases/tag/christmas-rc3-preview",
+    "demo_url": "",
+    "availability": "Downloadable release"
+  },
+  {
     "id": "doomed-prism",
     "name": "DOOMed Prism",
     "category": "Games",
